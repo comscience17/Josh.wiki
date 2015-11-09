@@ -1,0 +1,2 @@
+Welcome to the Josh wiki!
+     Josh (nickname) was born in Seoul, South Korea in 2000. He moved to America around 2011, and he is currently in sophomore (10th grade) of Cherry Hill High School East. His hobbies are playing hockey and clarinet. Joined GitHub in October 19th, 2015.  
